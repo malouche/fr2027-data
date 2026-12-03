@@ -75,7 +75,7 @@ The poll-level data come from the Wikipedia poll tables for the 2027 election
 (French and English pages), themselves licensed CC BY-SA 4.0, so the releases
 keep that licence. If you republish the data, credit the FR2027 Electoral
 Climate project (Dhafer Malouche) and the Wikipedia contributors, and share
-your version under the same licence.
+your version under the same licence. The full legal text is in [LICENSE](LICENSE).
 
 ## About the project
 
