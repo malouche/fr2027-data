@@ -5,10 +5,10 @@ average and a forecast for the 2027 French presidential election. The tables
 are released here, one GitHub release per forecast date. The
 [`fr2027`](https://github.com/malouche/fr2027) R package reads them.
 
-> **Status.** There are no releases yet. The weekly releases will start when
-> the project makes its derived data public. Until then the
-> [`fr2027` package](https://malouche.github.io/fr2027/) ships with synthetic
-> demo data (`fr_demo()`), so you can try it now.
+> **Status.** The first release is out (tag `2026-12-05`, polls model only),
+> and a new one follows every week. The
+> [`fr2027` package](https://malouche.github.io/fr2027/) reads them; to try it
+> without downloading anything it ships with synthetic demo data (`fr_demo()`).
 
 ## Getting the data
 
